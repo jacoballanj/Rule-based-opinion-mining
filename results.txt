@@ -1,0 +1,265 @@
+EXTRACTED OPINIONS
+
+Sentence: We've eaten in the backyard, delicious burgers and a salad of tasty tomatoes with burrata.
+Rule: adjective noun
+Opinion: delicious burgers
+Polarity: +
+------------------------------------------------------------
+Sentence: We've eaten in the backyard, delicious burgers and a salad of tasty tomatoes with burrata.
+Rule: adjective noun
+Opinion: tasty tomatoes
+Polarity: +
+------------------------------------------------------------
+Sentence: Tried also the tiramisu and great cocktail.
+Rule: adjective noun
+Opinion: great cocktail
+Polarity: +
+------------------------------------------------------------
+Sentence: We had a very nice evening.
+Rule: adjective noun
+Opinion: nice evening
+Polarity: +
+------------------------------------------------------------
+Sentence: We had a very nice evening.
+Rule: adverb adjective noun
+Opinion: very nice evening
+Polarity: +
+------------------------------------------------------------
+Sentence: Very polite waiters, nice atmosphere.
+Rule: adjective noun
+Opinion: polite waiters
+Polarity: +
+------------------------------------------------------------
+Sentence: Very polite waiters, nice atmosphere.
+Rule: adverb adjective noun
+Opinion: Very polite waiters
+Polarity: +
+------------------------------------------------------------
+Sentence: Excellent Restaurant, even with Live music on top!
+Rule: adjective noun
+Opinion: Excellent Restaurant
+Polarity: +
+------------------------------------------------------------
+Sentence: Also very friendly, attentive staff and biiig servings!
+Rule: adjective noun
+Opinion: attentive staff
+Polarity: +
+------------------------------------------------------------
+Sentence: Decent burger.
+Rule: adjective noun
+Opinion: Decent burger
+Polarity: +
+------------------------------------------------------------
+Sentence: This was a nice surprise they had a really nice vegetarian menu which I really enjoyed sweet potato with isoy and ginger Romaine leaves and hummus hamburger was also good Apart of fruity tea and Aperol sprizz Outside in a square beautiful evening and made my first night dinner in Linz Very enjoyable.
+Rule: adjective noun
+Opinion: beautiful evening
+Polarity: +
+------------------------------------------------------------
+Sentence: This was a nice surprise they had a really nice vegetarian menu which I really enjoyed sweet potato with isoy and ginger Romaine leaves and hummus hamburger was also good Apart of fruity tea and Aperol sprizz Outside in a square beautiful evening and made my first night dinner in Linz Very enjoyable.
+Rule: adjective noun
+Opinion: first night
+Polarity: unknown
+------------------------------------------------------------
+Sentence: Very delicious and creative dishes!
+Rule: adjective noun
+Opinion: creative dishes
+Polarity: +
+------------------------------------------------------------
+Sentence: English menu available.
+Rule: adjective noun
+Opinion: English menu
+Polarity: unknown
+------------------------------------------------------------
+Sentence: Nice place, good music bad experience.
+Rule: adjective noun
+Opinion: Nice place
+Polarity: +
+------------------------------------------------------------
+Sentence: Nice place, good music bad experience.
+Rule: adjective noun
+Opinion: good music
+Polarity: +
+------------------------------------------------------------
+Sentence: Nice place, good music bad experience.
+Rule: adjective noun
+Opinion: bad experience
+Polarity: -
+------------------------------------------------------------
+Sentence: Great idea for seasonal menu but foxglove mushrooms were drowned in heavy cream.
+Rule: adjective noun
+Opinion: seasonal menu
+Polarity: unknown
+------------------------------------------------------------
+Sentence: Otherwise great place in many ways.
+Rule: adjective noun
+Opinion: great place
+Polarity: +
+------------------------------------------------------------
+Sentence: Otherwise great place in many ways.
+Rule: adverb adjective noun
+Opinion: Otherwise great place
+Polarity: +
+------------------------------------------------------------
+Sentence: Good Austian food and beer.
+Rule: adjective noun
+Opinion: Austian food
+Polarity: unknown
+------------------------------------------------------------
+Sentence: Got a dish called Oxnfetzn, which were delicious grilled vegetables and meats with basil and sour creme.
+Rule: adjective noun
+Opinion: grilled vegetables
+Polarity: unknown
+------------------------------------------------------------
+Sentence: Super tasty food , nice atmosphere and friendly staff!
+Rule: adjective noun
+Opinion: friendly staff
+Polarity: +
+------------------------------------------------------------
+Sentence: The ambiance is perfekt.
+Rule: noun verb adjective
+Opinion: ambiance is perfekt
+Polarity: +
+------------------------------------------------------------
+Sentence: Food is delicious, staff is nice, drinks are good!
+Rule: noun verb adjective
+Opinion: Food is delicious
+Polarity: +
+------------------------------------------------------------
+Sentence: Food is delicious, staff is nice, drinks are good!
+Rule: noun verb adjective
+Opinion: staff is nice
+Polarity: +
+------------------------------------------------------------
+Sentence: Food is delicious, staff is nice, drinks are good!
+Rule: noun verb adjective
+Opinion: drinks are good
+Polarity: +
+------------------------------------------------------------
+Sentence: Nice atmosphere , very well decorated music , lights , furniture , decoration , friendly staff ( we had a Greek guy really friendly ) food is fair 
+
+Good place with a delicious food and nice atmosphere
+
+I recommend this restaurant.
+Rule: adjective noun
+Opinion: friendly staff
+Polarity: +
+------------------------------------------------------------
+Sentence: Nice atmosphere , very well decorated music , lights , furniture , decoration , friendly staff ( we had a Greek guy really friendly ) food is fair 
+
+Good place with a delicious food and nice atmosphere
+
+I recommend this restaurant.
+Rule: adjective noun
+Opinion: Good place
+Polarity: +
+------------------------------------------------------------
+Sentence: Nice atmosphere , very well decorated music , lights , furniture , decoration , friendly staff ( we had a Greek guy really friendly ) food is fair 
+
+Good place with a delicious food and nice atmosphere
+
+I recommend this restaurant.
+Rule: adjective noun
+Opinion: delicious food
+Polarity: +
+------------------------------------------------------------
+Sentence: Nice atmosphere , very well decorated music , lights , furniture , decoration , friendly staff ( we had a Greek guy really friendly ) food is fair 
+
+Good place with a delicious food and nice atmosphere
+
+I recommend this restaurant.
+Rule: noun verb adjective
+Opinion: food is fair
+Polarity: +
+------------------------------------------------------------
+Sentence: You can find traditional Austrian food with high quality in good price..i really liked the ambiance and design.
+Rule: adjective noun
+Opinion: Austrian food
+Polarity: unknown
+------------------------------------------------------------
+Sentence: You can find traditional Austrian food with high quality in good price..i really liked the ambiance and design.
+Rule: adjective noun
+Opinion: high quality
+Polarity: +
+------------------------------------------------------------
+Sentence: You can find traditional Austrian food with high quality in good price..i really liked the ambiance and design.
+Rule: adjective noun
+Opinion: good price
+Polarity: +
+------------------------------------------------------------
+Sentence: Quality and portion of food was very good considering its price..It is a popular place in Linz, thus at certain times you might need to do reservation.
+Rule: adjective noun
+Opinion: popular place
+Polarity: +
+------------------------------------------------------------
+Sentence: Quality and portion of food was very good considering its price..It is a popular place in Linz, thus at certain times you might need to do reservation.
+Rule: noun verb adverb adjective
+Opinion: food was very good
+Polarity: +
+------------------------------------------------------------
+Sentence: Food was good.
+Rule: noun verb adjective
+Opinion: Food was good
+Polarity: +
+------------------------------------------------------------
+Sentence: Ambience was nice.
+Rule: noun verb adjective
+Opinion: Ambience was nice
+Polarity: +
+------------------------------------------------------------
+Sentence: Excellent service and great food!
+Rule: adjective noun
+Opinion: Excellent service
+Polarity: +
+------------------------------------------------------------
+Sentence: Excellent service and great food!
+Rule: adjective noun
+Opinion: great food
+Polarity: +
+------------------------------------------------------------
+Sentence: Will come again 
+
+pleasant atmosphere, food ok, nothing special, roasted vegetables very tasty, steak not as soft as it should be, service quite bad, but you can't expect better from young students, I guess
+
+Very good and enjoyable night at stadtliebe, food was really good and the atmosphere great.
+Rule: adjective noun
+Opinion: pleasant atmosphere
+Polarity: +
+------------------------------------------------------------
+Sentence: Will come again 
+
+pleasant atmosphere, food ok, nothing special, roasted vegetables very tasty, steak not as soft as it should be, service quite bad, but you can't expect better from young students, I guess
+
+Very good and enjoyable night at stadtliebe, food was really good and the atmosphere great.
+Rule: adjective noun
+Opinion: roasted vegetables
+Polarity: unknown
+------------------------------------------------------------
+Sentence: Will come again 
+
+pleasant atmosphere, food ok, nothing special, roasted vegetables very tasty, steak not as soft as it should be, service quite bad, but you can't expect better from young students, I guess
+
+Very good and enjoyable night at stadtliebe, food was really good and the atmosphere great.
+Rule: adjective noun
+Opinion: enjoyable night
+Polarity: +
+------------------------------------------------------------
+Sentence: Will come again 
+
+pleasant atmosphere, food ok, nothing special, roasted vegetables very tasty, steak not as soft as it should be, service quite bad, but you can't expect better from young students, I guess
+
+Very good and enjoyable night at stadtliebe, food was really good and the atmosphere great.
+Rule: adverb adjective noun
+Opinion: again pleasant atmosphere
+Polarity: +
+------------------------------------------------------------
+Sentence: Will come again 
+
+pleasant atmosphere, food ok, nothing special, roasted vegetables very tasty, steak not as soft as it should be, service quite bad, but you can't expect better from young students, I guess
+
+Very good and enjoyable night at stadtliebe, food was really good and the atmosphere great.
+Rule: noun verb adverb adjective
+Opinion: food was really good
+Polarity: +
+------------------------------------------------------------
+
+TOTAL OPINIONS FOUND: 45
